@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "nsh-ui",
+      "version": "0.2.0",
+      "source": "git+https://github.com/native-shell/nsh-ui?rev=cfb76222285df60bbd754a47cd8c772c940bdd37",
+      "commit": "cfb76222285df60bbd754a47cd8c772c940bdd37",
+      "dir": "github.com/native-shell/nsh-ui/cfb76222285d",
+      "module": "nsh-ui"
+    }
+  ]
+}

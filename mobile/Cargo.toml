@@ -1,0 +1,20 @@
+[package]
+name = "netcare-mobile"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+nsh-core = "=0.11.1"
+netcare-ui-host = { path = "../ui-host" }
+plugin-api.workspace = true
+netcare-ext-shell = { path = "../extensions/shell" }
+netcare-ext-messages = { path = "../extensions/messages" }
+netcare-ext-dashboard = { path = "../extensions/dashboard" }
+netcare-ext-requests = { path = "../extensions/requests" }
+netcare-ext-tickets = { path = "../extensions/tickets" }
+netcare-ext-complaints = { path = "../extensions/complaints" }
+netcare-ext-shifts = { path = "../extensions/shifts" }
+netcare-ext-settings = { path = "../extensions/settings" }
+netcare-ext-demoui = { path = "../extensions/demoui" }

@@ -1,0 +1,13 @@
+[package]
+name = "netcare-ext-shifts"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[[bin]]
+name = "shifts"
+path = "src/main.rs"
+
+[dependencies]
+plugin-api.workspace = true
+netcare-extension-components = { path = "../components" }

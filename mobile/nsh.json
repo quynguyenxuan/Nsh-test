@@ -1,0 +1,21 @@
+{
+  "name": "NetCare AI Rust",
+  "id": "com.example.netcare.rust",
+  "appearance": "light",
+  "theme": {
+    "cssVars": {
+      "theme": { "radius": "0.75rem" },
+      "light": {
+        "background": "#ffffff",
+        "foreground": "#17212b",
+        "primary": "#2481cc",
+        "primary-foreground": "#ffffff",
+        "accent": "#e9f4fc",
+        "accent-foreground": "#17212b",
+        "ring": "#2481cc"
+      }
+    }
+  },
+  "rust": ".",
+  "root": "App"
+}

@@ -1,0 +1,12 @@
+[package]
+name = "netcare-ext-shell"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[[bin]]
+name = "shell"
+path = "src/main.rs"
+
+[dependencies]
+plugin-api.workspace = true

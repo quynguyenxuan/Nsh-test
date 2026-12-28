@@ -1,0 +1,26 @@
+[package]
+name = "netcare-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[features]
+gui = ["dep:netcare-ui-host", "dep:nsh-core", "dep:nsh-platform-linux", "dep:nsh-platform-macos", "dep:nsh-platform-windows"]
+
+[dependencies]
+anyhow = "1"
+netcare-ui-host = { path = "../ui-host", optional = true }
+nsh-core = { version = "=0.11.1", optional = true }
+plugin-api = { path = "../plugin-api" }
+serde_json = "1"
+wasmtime = { version = "51.0.2", default-features = false, features = ["anyhow", "cranelift", "runtime", "std"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+nsh-platform-linux = { version = "=0.11.1", default-features = false, optional = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+nsh-platform-macos = { version = "=0.11.1", default-features = false, optional = true }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+nsh-platform-windows = { version = "=0.11.1", default-features = false, optional = true }

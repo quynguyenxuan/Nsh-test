@@ -1,0 +1,12 @@
+{
+  "name": "NetCare AI JS",
+  "id": "com.example.netcare.js",
+  "appearance": "light",
+  "entry": "App.jsx",
+  "dependencies": {
+    "nsh-ui": {
+      "github": "native-shell/nsh-ui",
+      "rev": "cfb76222285df60bbd754a47cd8c772c940bdd37"
+    }
+  }
+}

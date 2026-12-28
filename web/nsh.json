@@ -1,0 +1,7 @@
+{
+  "name": "NetCare AI",
+  "id": "com.example.netcare",
+  "appearance": "light",
+  "rust": ".",
+  "root": "App"
+}

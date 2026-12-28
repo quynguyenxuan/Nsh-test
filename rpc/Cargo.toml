@@ -1,0 +1,15 @@
+[package]
+name = "greet-rpc"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+buffa = { version = "0.9", features = ["json"] }
+connectrpc.workspace = true
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[build-dependencies]
+connectrpc-build = "0.10"
